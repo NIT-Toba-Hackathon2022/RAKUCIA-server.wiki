@@ -1,5 +1,5 @@
 ## 「食べたいもの」テーブル
-```sql=
+```sql
 create table food(
   user_id varchar(255), // 登録した人のLINEのuserId
   recipeTitle varchar(255), // レシピのタイトル
